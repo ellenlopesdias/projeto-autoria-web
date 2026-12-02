@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cardápio | Delirius'Esp</title>
+  <meta name="description" content="Cardápio de espetinhos do Delirius'Esp com preços.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="marca" href="index.html"><img src="images/logo.svg" alt="" width="40" height="40"><span>Delirius'Esp</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
+      <nav aria-label="Menu principal">
+        <ul class="nav-lista" id="menu-principal"><li><a href="index.html">Início</a></li><li><a href="cardapio.html" aria-current="page">Cardápio</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="sobre.html">Sobre nós</a></li><li><a href="contato.html">Contato</a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="page-titulo">
+      <div class="container">
+        <h1>Cardápio</h1>
+        <p>Todos os espetinhos são servidos com farofa e vinagrete da casa.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <h2>Espetinhos e preços</h2>
+        <div class="filtro">
+          <button class="btn btn-sec" id="filtro-botao" type="button" aria-expanded="false" aria-controls="filtro-menu">Filtrar por tipo ▾</button>
+          <ul class="dropdown-menu" id="filtro-menu">
+            <li><button type="button" data-filtro="todos">Todos</button></li>
+            <li><button type="button" data-filtro="Carne">Carnes</button></li>
+            <li><button type="button" data-filtro="Frango">Frango</button></li>
+            <li><button type="button" data-filtro="Vegetariano">Vegetarianos</button></li>
+          </ul>
+        </div>
+        <div class="tabela-wrap">
+          <table>
+            <caption>Espetinhos do Delirius'Esp com tipo, descrição e preço por unidade</caption>
+            <thead>
+              <tr><th scope="col">Espetinho</th><th scope="col">Tipo</th><th scope="col">Descrição</th><th scope="col">Preço</th></tr>
+            </thead>
+            <tbody><tr data-tipo="Carne"><th scope="row">Carne bovina</th><td>Carne</td><td>Alcatra marinada com alho e ervas</td><td class="preco">R$ 12,00</td></tr><tr data-tipo="Frango"><th scope="row">Frango</th><td>Frango</td><td>Peito de frango com bacon</td><td class="preco">R$ 10,00</td></tr><tr data-tipo="Frango"><th scope="row">Coração</th><td>Frango</td><td>Coração de frango temperado</td><td class="preco">R$ 9,00</td></tr><tr data-tipo="Vegetariano"><th scope="row">Queijo coalho</th><td>Vegetariano</td><td>Com melaço de cana</td><td class="preco">R$ 11,00</td></tr><tr data-tipo="Carne"><th scope="row">Linguiça toscana</th><td>Carne</td><td>Linguiça artesanal suína</td><td class="preco">R$ 10,00</td></tr><tr data-tipo="Vegetariano"><th scope="row">Legumes na brasa</th><td>Vegetariano</td><td>Pimentão, cebola e abobrinha</td><td class="preco">R$ 8,00</td></tr><tr data-tipo="Frango"><th scope="row">Medalhão de frango</th><td>Frango</td><td>Envolto em bacon crocante</td><td class="preco">R$ 12,00</td></tr><tr data-tipo="Carne"><th scope="row">Picanha</th><td>Carne</td><td>Corte nobre ao ponto</td><td class="preco">R$ 16,00</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao faixa">
+      <div class="container duas-colunas">
+        <div>
+          <h2>Pontos da carne</h2>
+          <dl class="glossario">
+            <dt>Mal passado</dt><dd>Selado por fora e suculento por dentro.</dd>
+            <dt>Ao ponto</dt><dd>Rosado no centro, o preferido da casa.</dd>
+            <dt>Bem passado</dt><dd>Sem rosa no interior.</dd>
+          </dl>
+        </div>
+        <div>
+          <h2>Acompanhamentos</h2>
+          <ul class="lista-check">
+            <li>Farofa crocante da casa</li>
+            <li>Vinagrete fresquinho</li>
+            <li>Arroz de leite</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <section>
+        <h2>Delirius'Esp</h2>
+        <p>O espetinho que dá delírio.</p>
+      </section>
+      <section>
+        <h2>Funcionamento</h2>
+        <p>Terça a sexta, 17h às 23h30</p>
+        <p>Pilões centro, 123, Pilões - RN</p>
+      </section>
+      <section>
+        <h2>Redes</h2>
+        <p><a href="contato.html">Fale com a gente pelo formulário de contato</a></p>
+      </section>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
